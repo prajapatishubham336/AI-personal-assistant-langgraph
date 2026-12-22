@@ -1,42 +1,96 @@
+cd D:\MLOPS\ai_personal_assistant
+
 @"
-# Environment variables and secrets
+# =========================
+# Environment variables
+# =========================
 .env
 .env.*
 !.env.example
+.envrc
+secrets/
+*.pem
+*.key
 
+# =========================
 # Python
+# =========================
 __pycache__/
 *.py[cod]
+*.so
 .venv/
 venv/
+env/
+ENV/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.pytype/
+.pyre/
+.coverage
+htmlcov/
 *.egg-info/
+dist/
+build/
 
-# Node.js and Next.js
+# =========================
+# Node.js / Next.js
+# =========================
 node_modules/
 .next/
 out/
 .vercel/
 .turbo/
 *.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
 
+# =========================
+# Electron
+# =========================
+release/
+electron/dist/
+electron/out/
+
+# =========================
 # Logs and temporary files
+# =========================
 *.log
 logs/
 temp/
 tmp/
 
+# =========================
 # IDE and OS
+# =========================
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Local databases and generated data
+# =========================
+# Databases and generated data
+# =========================
 *.db
 *.sqlite
 *.sqlite3
+data/
+chroma_db/
+pinecone_data/
+uploads/
+
+# =========================
+# Testing
+# =========================
 coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
 "@ | Set-Content .gitignore
