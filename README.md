@@ -439,7 +439,7 @@ Add a `LICENSE` file to the repository before declaring a specific open-source l
 
 ## 👨‍💻 Author
 
-**Shubham**
+**Shubham Prajapati**
 
 AI / ML & AI Engineer
 
